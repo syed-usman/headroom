@@ -1,0 +1,29 @@
+name: Cleanup rule
+description: Suggest a folder or cache that Headroom should find and explain
+labels: [rule]
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Path
+      placeholder: ~/Library/Caches/SomeTool
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it is and which tool creates it
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Safety tier
+      options:
+        - T1 Safe (rebuilt automatically, nothing to download)
+        - T2 Redownloadable (comes back, but costs bandwidth)
+        - T3 Stale / System (needs a judgement call)
+  - type: input
+    id: size
+    attributes:
+      label: Typical size on your Mac
