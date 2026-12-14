@@ -25,6 +25,7 @@ cp .build/HeadroomApp Headroom.app/Contents/MacOS/HeadroomApp
 chmod +x Headroom.app/Contents/MacOS/HeadroomApp
 
 # 5. Bundle Icon & Plist
+cp Resources/Info.plist Headroom.app/Contents/Info.plist
 if [ -f "Resources/AppIcon.icns" ]; then
     cp Resources/AppIcon.icns Headroom.app/Contents/Resources/AppIcon.icns
 fi
